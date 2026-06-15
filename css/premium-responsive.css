@@ -1,0 +1,183 @@
+
+@media (max-width: 768px) {
+  body.premium-theme .site-header,
+  body.premium-theme.page-home .site-header,
+  body.premium-theme.page-inner.page-hero-overlay .site-header {
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: var(--header-h);
+    border-radius: 0;
+  }
+
+  body.premium-theme .hero-premium h1 {
+    font-size: clamp(2rem, 8vw, 2.85rem);
+  }
+
+  body.premium-theme .hero-stat {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+
+  body.premium-theme .section__title {
+    font-size: clamp(1.8rem, 6vw, 2.35rem);
+  }
+
+  body.premium-theme .faq-item__trigger::before {
+    display: none;
+  }
+
+  body.premium-theme .site-header__nav-inner {
+    background: var(--pf-dark-card) !important;
+    border-bottom: 2px solid var(--pf-gold) !important;
+  }
+
+  body.premium-theme .site-header__nav-inner .nav-link {
+    color: var(--pf-text-soft) !important;
+    background: transparent;
+  }
+
+  body.premium-theme .site-header__nav-inner .nav-link:hover,
+  body.premium-theme .site-header__nav-inner .nav-link.is-active,
+  body.premium-theme .site-header__nav-inner .nav-link[aria-current="page"] {
+    background: var(--pf-gold-soft) !important;
+    color: var(--pf-gold-light) !important;
+  }
+
+  body.premium-theme .btn--nav-login {
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    color: var(--pf-text-soft) !important;
+    box-shadow: none !important;
+  }
+
+  body.premium-theme .btn--nav-register {
+    background: linear-gradient(135deg, var(--pf-gold-dark), var(--pf-gold-light)) !important;
+    border: none !important;
+    color: var(--pf-black) !important;
+  }
+
+  body.premium-theme .nav-toggle {
+    background: var(--pf-dark-card) !important;
+    border-color: var(--pf-gold-border) !important;
+  }
+
+  body.premium-theme .nav-toggle__bar {
+    background: var(--pf-gold-light) !important;
+    box-shadow: none !important;
+  }
+
+  body.premium-theme .nav-toggle:hover,
+  body.premium-theme .nav-toggle[aria-expanded="true"] {
+    background: var(--pf-dark-elevated) !important;
+    border-color: var(--pf-gold) !important;
+    box-shadow: 0 0 0 3px var(--pf-gold-soft) !important;
+  }
+
+  body.premium-theme .pricing-card--featured {
+    transform: none;
+  }
+
+  body.premium-theme .cta-band {
+    padding: 2.25rem 1.15rem;
+  }
+
+  body.premium-theme .login-form.card-surface,
+  body.premium-theme .register-form.card-surface {
+    padding: 1.65rem 1.25rem;
+    border-radius: 16px;
+  }
+
+  body.premium-theme .register-role-card__surface {
+    min-height: auto;
+    padding: 0.9rem 0.85rem;
+  }
+
+  body.premium-theme .logo-pill.logo-pill--brand {
+    min-width: 132px;
+    height: 68px;
+    padding: 0.85rem 1.25rem;
+  }
+
+  body.premium-theme .logo-pill--brand img {
+    max-width: 104px;
+    height: 28px;
+  }
+
+  body.premium-theme .logo-marquee__group {
+    gap: 1rem;
+  }
+
+  body.premium-theme .dash-sidebar-toggle {
+    background: var(--pf-dark-card);
+    border-color: var(--pf-gold-border);
+    color: var(--pf-gold-light);
+  }
+
+  body.premium-theme .dash-sidebar-toggle:hover {
+    border-color: var(--pf-gold);
+    color: var(--pf-gold);
+    background: var(--pf-dark-elevated);
+  }
+
+  body.premium-theme .dashboard-sidebar-pro {
+    border-right: 1px solid var(--pf-gold-border);
+    box-shadow: 8px 0 40px rgba(0, 0, 0, 0.55);
+  }
+
+  body.premium-theme .dashboard-top h1 {
+    font-size: 1.35rem;
+  }
+
+  body.premium-theme .dash-stat-card__delta--up {
+    background: rgba(212, 175, 55, 0.18);
+    color: var(--pf-gold-light);
+  }
+
+  body.premium-theme .dash-stat-card__delta--down {
+    background: rgba(232, 160, 160, 0.15);
+    color: #e8a0a0;
+  }
+
+  body.premium-theme .dash-stat-card__delta--flat {
+    background: var(--pf-dark-3);
+    color: var(--pf-text-muted);
+  }
+
+  body.premium-theme .customer-dash-hero {
+    background: linear-gradient(120deg, var(--pf-gold-dark) 0%, var(--pf-gold) 50%, var(--pf-gold-light) 100%);
+    box-shadow: 0 16px 48px rgba(212, 175, 55, 0.2);
+  }
+
+  body.premium-theme .customer-dash-hero .btn--primary {
+    background: var(--pf-black);
+    color: var(--pf-gold-light);
+    border-color: var(--pf-black);
+  }
+}
+
+@media (max-width: 1024px) {
+  body.premium-theme.dashboard-page .dashboard-backdrop.is-open {
+    display: block;
+    opacity: 1;
+    background: rgba(7, 7, 11, 0.72);
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  body.premium-theme .site-header > .container.site-header__inner {
+    width: calc(100% - 2rem);
+  }
+}
+
+@media (min-width: 1200px) {
+  body.premium-theme .hero-premium__content {
+    max-width: 900px;
+  }
+
+  body.premium-theme .section__title {
+    font-size: 2.85rem;
+  }
+}
